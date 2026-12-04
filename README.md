@@ -1,0 +1,2 @@
+# aksaray-konaklama
+aksaray-konaklama
